@@ -1,0 +1,9 @@
+Name: Faizan Ahmed
+5 CSE 4X
+
+int a = 58;
+a /= 2;
+int main()
+{
+	printf("%d", a);
+}
